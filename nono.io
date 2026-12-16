@@ -1,7 +1,7 @@
 $ORIGIN .
 $TTL 300	; 5 minutes
 nono.io			IN SOA	ns-he.nono.io. briancunnie.gmail.com. (
-				1795535215 ; serial
+				1797380780 ; serial
 				600        ; refresh (10 minutes)
 				300        ; retry (5 minutes)
 				604800     ; expire (1 week)
@@ -17,9 +17,10 @@ nono.io			IN SOA	ns-he.nono.io. briancunnie.gmail.com. (
 			AAAA  2606:50c0:8001::153
 			AAAA  2606:50c0:8002::153
 			AAAA  2606:50c0:8003::153
-			MX	10 mail.protonmail.ch.
+			MX	1 smtp.google.com
 			TXT	"v=spf1 include:_spf.protonmail.ch mx -all"
 			TXT	"protonmail-verification=b436783699a0193f50f95f63e069bb04b0ccec5f"
+			TXT	"google-site-verification=TyUBRWT1utc9SRshu9GNrijPtPGDbhE17qujPp0dMNI"
 $ORIGIN nono.io.
 _dmarc			TXT	"v=DMARC1; p=reject; rua=mailto:yoyo@nono.io"
 _github-pages-challenge-cunnie 	TXT "0253265beb6785e53f98a507a7bf95"
