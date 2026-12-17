@@ -1,7 +1,7 @@
 $ORIGIN .
 $TTL 300	; 5 minutes
 nono.io			IN SOA	ns-he.nono.io. briancunnie.gmail.com. (
-				1797380780 ; serial
+				1797522960 ; serial
 				600        ; refresh (10 minutes)
 				300        ; retry (5 minutes)
 				604800     ; expire (1 week)
@@ -17,14 +17,17 @@ nono.io			IN SOA	ns-he.nono.io. briancunnie.gmail.com. (
 			AAAA  2606:50c0:8001::153
 			AAAA  2606:50c0:8002::153
 			AAAA  2606:50c0:8003::153
-			MX	1 smtp.google.com
-			TXT	"v=spf1 include:_spf.protonmail.ch mx -all"
+			MX	1 smtp.google.com.
+			TXT	"v=spf1 include:_spf.google.com include:_spf.protonmail.ch mx ~all"
 			TXT	"protonmail-verification=b436783699a0193f50f95f63e069bb04b0ccec5f"
 			TXT	"google-site-verification=TyUBRWT1utc9SRshu9GNrijPtPGDbhE17qujPp0dMNI"
 $ORIGIN nono.io.
 _dmarc			TXT	"v=DMARC1; p=reject; rua=mailto:yoyo@nono.io"
 _github-pages-challenge-cunnie 	TXT "0253265beb6785e53f98a507a7bf95"
 $ORIGIN _domainkey.nono.io.
+$ORIGIN _domainkey.nono.io.
+google                  TXT     ( "v=DKIM1;k=rsa;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAi5mFXENX5DG0nkhCHdlY5ezY2eNFaXaBjXbPv5Aw1mw4wNErcDHwSuynXcPD9JWGEbeXBDJrbvTMV+WjN5PwkYuDdnKuHP7md4i8kwVsDQKaq7MlxAw0ORSRC5dcqfJhbt4uvlft+b6OscryKN6muDvAWPj6zzV0pocfQOopIp5N1H6MBF1S/8jVB3fh"
+                                  "NY42XfAv4FDOefDLuRTA5NugQ1Rv5dVjUXIxY6sYxnYvQcT540zz//itJehQGrDj++E+B1EKmj6TneJnsULA5RxY/qDjWr/QMER2h4uq4nIOJW52vM3RcCcJqWX2OfOiq0fonkhM/HL2GzY4gZdvv6aoFQIDAQAB" )
 protonmail		CNAME	protonmail.domainkey.dpxfut4a5wa5rl55p2q5ghiiyozieqieg5zl3wsydxdvop4hmiokq.domains.proton.ch.
 protonmail2		CNAME	protonmail2.domainkey.dpxfut4a5wa5rl55p2q5ghiiyozieqieg5zl3wsydxdvop4hmiokq.domains.proton.ch.
 protonmail3		CNAME	protonmail3.domainkey.dpxfut4a5wa5rl55p2q5ghiiyozieqieg5zl3wsydxdvop4hmiokq.domains.proton.ch.
